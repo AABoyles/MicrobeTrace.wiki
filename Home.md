@@ -30,13 +30,6 @@ Types of Files:
 ## Advanced
 
 * ["Installation"](https://github.com/AABoyles/WebMicrobeTrace/wiki/Installation)
-
-## [Troubleshooting](https://github.com/AABoyles/WebMicrobeTrace/wiki/Troubleshooting)
-
-## [Contributing](https://github.com/AABoyles/WebMicrobeTrace/wiki/Contributing)
-
-If you'd like to help, contributions are most welcome! The simplest thing you can do is test the program and try to find bugs. If you catch one, please [file an issue](https://github.com/CDCgov/MicrobeTRACE/issues/new).
-
-We could also use some help [documenting features](https://github.com/AABoyles/WebMicrobeTrace/wiki/Unwritten-Documentation-Requirements).
-
-If you can code and would like to submit patches, please read over the [Contributing page](https://github.com/AABoyles/WebMicrobeTrace/wiki/Contributing#architecture) and [CDC's Contribution guidelines](https://github.com/CDCgov/MicrobeTRACE/blob/master/CONTRIBUTING.md#procedural-stuff).
+* [Deployment](https://github.com/AABoyles/WebMicrobeTrace/wiki/Deployment)
+* [Troubleshooting](https://github.com/AABoyles/WebMicrobeTrace/wiki/Troubleshooting)
+* [Contributing](https://github.com/AABoyles/WebMicrobeTrace/wiki/Contributing)
