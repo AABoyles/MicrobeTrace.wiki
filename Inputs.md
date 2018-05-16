@@ -1,16 +1,10 @@
-There are essentially three types of inputs: 
+There are essentially four types of inputs: 
 
-* [FASTA Files](https://github.com/CDCgov/MicrobeTRACE/wiki/FASTA-Files)
-* [Edge CSVs](https://github.com/CDCgov/MicrobeTRACE/wiki/Edge-CSVs), and
-* [Node CSVs](https://github.com/CDCgov/MicrobeTRACE/wiki/Node-CSVs)
+* [FASTA Files](https://github.com/CDCgov/MicrobeTRACE/wiki/FASTA-Files),
+* [Edge CSVs](https://github.com/CDCgov/MicrobeTRACE/wiki/Edge-CSVs),
+* [Node CSVs](https://github.com/CDCgov/MicrobeTRACE/wiki/Node-CSVs), and
+* [Distance Matrices]()
 
-[Samples of all three of these formats are available here.](https://github.com/CDCgov/MicrobeTRACE/releases/download/v0.1.5/ExampleInputFiles.zip)
+[Samples of all of these formats are available here.](https://github.com/CDCgov/MicrobeTRACE/releases/download/v0.1.5/ExampleInputFiles.zip)
 
-In order to construct a network, you *must* provide *either* a [FASTA File](https://github.com/CDCgov/MicrobeTRACE/wiki/FASTA-Files) or an [Edge CSV](https://github.com/CDCgov/MicrobeTRACE/wiki/Edge-CSVs). In either case, a [Node CSV](https://github.com/CDCgov/MicrobeTRACE/wiki/Node-CSVs) is optional. Stated differently, the possible input combinations are:
-
-| | An [Edge CSV](https://github.com/CDCgov/MicrobeTRACE/wiki/Edge-CSVs)... | A [FASTA file](https://github.com/CDCgov/MicrobeTRACE/wiki/FASTA-Files)... | A [Node CSV](https://github.com/CDCgov/MicrobeTRACE/wiki/Node-CSVs)... |
-| ---------------------------------------------------------------------- | :------: | :------: | :------: |
-| ...Alone                                                                  | &#x2714; | &#x2714; | &#x2718; |
-| ...With a [Node CSV](https://github.com/CDCgov/MicrobeTRACE/wiki/Node-CSVs) | &#x2714; | &#x2714; | &#x2718; |
-| ...With an [Edge CSV](https://github.com/CDCgov/MicrobeTRACE/wiki/Edge-CSVs) | &#x2718; | &#x2718; | &#x2714; |
-| ...With a [FASTA File](https://github.com/CDCgov/MicrobeTRACE/wiki/FASTA-Files)  | &#x2718; | &#x2718; | &#x2714; |
+MicrobeTrace will theoretically render any combination of any number of these file types. In practice, however, you should generally only need one or two files: one containing either network information (like an Edgte CSV or Distance Matrix) and possibly one containing information about the individuals in the network (like a Node CSV).
