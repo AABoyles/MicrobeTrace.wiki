@@ -13,8 +13,9 @@ For additional information, please see also the [User Manual](https://github.com
 
 Types of Files:
 * [FASTA Files](https://github.com/AABoyles/WebMicrobeTrace/wiki/FASTA-Files)
-* [Edge CSVs](https://github.com/AABoyles/WebMicrobeTrace/wiki/Edge-CSVs)
-* [Node CSVs](https://github.com/AABoyles/WebMicrobeTrace/wiki/Node-CSVs)
+* [Edge Lists](https://github.com/AABoyles/WebMicrobeTrace/wiki/Edge-CSVs)
+* [Node Lists](https://github.com/AABoyles/WebMicrobeTrace/wiki/Node-CSVs)
+* [Distance Matrices](https://github.com/AABoyles/WebMicrobeTrace/wiki/Distance-Matrices)
 
 ## Views
 
@@ -26,10 +27,17 @@ Types of Files:
 * [Heatmap](https://github.com/AABoyles/WebMicrobeTrace/wiki/Heatmap)
 * [Flow Diagram](https://github.com/AABoyles/WebMicrobeTrace/wiki/Flow-Diagram)
 * [3D Network](https://github.com/AABoyles/WebMicrobeTrace/wiki/3D-Network)
+* [Bubbles](https://github.com/AABoyles/WebMicrobeTrace/wiki/Bubbles)
+* [Waterfall](https://github.com/AABoyles/WebMicrobeTrace/wiki/Waterfall)
+* [Gantt](https://github.com/AABoyles/WebMicrobeTrace/wiki/Gantt)
+* [Timeline](https://github.com/AABoyles/WebMicrobeTrace/wiki/Timeline)
+
+## More
+
+* [Troubleshooting](https://github.com/AABoyles/WebMicrobeTrace/wiki/Troubleshooting)
 
 ## Advanced
 
 * ["Installation"](https://github.com/AABoyles/WebMicrobeTrace/wiki/Installation)
 * [Deployment](https://github.com/AABoyles/WebMicrobeTrace/wiki/Deployment)
-* [Troubleshooting](https://github.com/AABoyles/WebMicrobeTrace/wiki/Troubleshooting)
 * [Contributing](https://github.com/AABoyles/WebMicrobeTrace/wiki/Contributing)
