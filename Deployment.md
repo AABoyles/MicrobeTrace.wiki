@@ -20,6 +20,17 @@ npm start
 
 You should now be able to access your MicrobeTrace instance by visiting http://localhost:5000/
 
+## Deploying to Heroku
+
+The public instance of MicrobeTrace is currently served from Heroku, following the `master` branch of the repository. If you'd like to mirror this architecture for your own instance of MicrobeTrace, simply:
+
+1. [Fork this Repository](https://github.com/AABoyles/WebMicrobeTrace).
+2. [Create a new Heroku App](https://dashboard.heroku.com/new-app).
+3. Point the Heroku app to your fork of the MicrobeTrace Repo.
+4. Set Heroku to update automatically whenever `whateveryourbranchis` is updated.
+
+And you're done. Good job!
+
 ## Deploying to S3
 
 Deploying to S3 is a pain in the neck if you don't have the AWSCLI installed, so do us all a favor and [get that set up first](https://docs.aws.amazon.com/cli/latest/userguide/installing.html). Also, create a bucket from which to [serve the files](https://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html). Then, from the MicrobeTrace directory,
@@ -29,3 +40,5 @@ aws s3 cp s3://<your-bucket>/ * -R
 ```
 
 As soon as the upload is complete, your MicrobeTrace instance should be available at `http://<your-bucket>.s3-website-<AWS-region>.amazonaws.com`
+
+Note that this won't update like a heroku deployment will ([there is not enough room on this wikipage](https://en.wikiquote.org/wiki/Pierre_de_Fermat) to explain how to set up that architecture).
