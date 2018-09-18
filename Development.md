@@ -54,12 +54,20 @@ Under the hood, MicrobeTrace tracks everything it needs in two global objects: `
 
 `app` is almost completely created by the `scripts/common.js` file, which was used in earlier versions of MicrobeTrace to make code portable across windows. Now it is simply included in `index.html` (along with all the requisite libraries).
 
+### `session` in detail
+
+`session` contains all the information that is unique to that session of MicrobeTrace. Specifically:
+```javascript
+session.data - all the data, as Javascript objects
+session.data.nodes - an array of distinct nodes (i.e. with a unique "id") as a Javascript object
+session.data.links - an array of distinct, non-directed links. While we may be able to paint arrows on links, link objects are deduplicated by checking for (a.source === b.source && a.target === b.target) || (a.source === b.target && a.target === b.source), meaning we cannot represent two directed links between two nodes.
+session.style - everything needed to color, draw and style your session.
+```
+
 ## Getting your feet wet
 
-1. Documentation - There's this Wiki, the Wiki from MicrobeTrace Classic, and the User Manual. It's all a bit disorganized.
-2. Branding - Make a [non-terrible website](http://aaboyles.github.com/MicrobeTrace/), please.
-3. Testing - [(Out testing regime)](https://github.com/AABoyles/WebMicrobeTrace/tree/master/test) leaves something to be desired. We need to develop a battery of Unit tests, E2E tests, and adversarial tests, along with an automated testing infrastructure to verify application consistency before deployment.
-4. Check out what's going on [in the issues](https://github.com/AABoyles/WebMicrobeTrace/issues). Try picking a feature request and seeing if you can implement it.
+1. Testing - [(Our testing regime)](https://github.com/AABoyles/WebMicrobeTrace/tree/master/test) leaves something to be desired. We need to develop a battery of Unit tests, E2E tests, and adversarial tests, along with an automated testing infrastructure to verify application consistency before deployment.
+2. Check out what's going on [in the issues](https://github.com/AABoyles/WebMicrobeTrace/issues). Try picking a feature request and seeing if you can implement it.
 
 ### Adding a component
 
@@ -93,7 +101,7 @@ and do amazing things with it, be my guest.
 
 ## Other stuff
 
-There are a few especially odd dependencies I should mention:
+In addition to MicrobeTrace, several related Open Source projects have been developed or improved-upon in support of MicrobeTrace. These are:
 
 ### [tn93.js](https://www.npmjs.com/package/tn93)
 
