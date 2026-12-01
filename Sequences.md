@@ -1,27 +1,35 @@
-1. Click the Sequences_1 button next to the Settings button.
-2. Click the Sequences option. The system displays the sequences in a new window.
+The Sequences view draws the sequences of your nodes as an alignment: one row per sequence, one colored cell per position. Use it to see where sequences differ, and where gaps fall. It is at **View > Phylogenetics > Sequences**.
 
-## Changing the Display
+## Opening it
 
-You can use the buttons at the top of the page to change the display. Click on a button to see the options available for the button.
+The view needs sequences, from a [FASTA-Files](FASTA-Files) file or a node list with a sequence column. It draws the sequences as they are in your data. For sequences to line up, align them when you load them (see [Alignment](Alignment)). If none of your nodes has a sequence, the view says so.
 
-The buttons are described below.
-Import: Use the Import button to import data into the sequences.
+## Reading it
 
-Sorting: Use the Sorting button to sort the data displayed and change the order of the display. 
+Each row is one node, with its ID at the left. Each column is one position. Each cell is colored by its base:
 
-Filter: Use the Filter button to hide columns and sequences or reset the sequences back to the original setting after making changes.
+- **A**, **C**, **G** and **T** each have their own color.
+- **Other** (grey) covers gaps and ambiguity codes.
 
-Selection: Use the Selection button to invert columns and rows or reset the sequences back to the original setting after making changes.
+The key at the bottom of the view shows the colors. Letters are drawn in the cells only when the cells are at least 7 pixels wide and 8 pixels tall. Smaller cells show no letters, and the view says so.
 
-Vis. Elements: Use the Vis. Elements button to hide or show different labels, sliders, meta information, or to reset the sequences back to the original setting after making changes.
+The alignment is drawn in the background. While it is drawn, the view shows progress, with a Cancel button.
 
-Color Scheme: Use the Color Scheme button to change the color scheme of the sequences.
+## Moving around
 
-The current color is highlighted. 
+Drag the alignment to pan it, and scroll to zoom. The IDs stay at the left as you move.
 
-Extras: Use the Extras button to add a consensus sequence or to jump to a column in the sequences.
+## Settings
 
-Export: Use the Export button to export the sequences into other formats or share in a URL.
+Click the gear button, **Sequences Settings**, to open the panel on the left.
 
-Help: Use the Help button to display and view information about the project, report issues, or open the user manual.
+- **Width** and **Height**: the size of each cell, in pixels.
+- **Letters**: **Show** or **Hide** the base letters in the cells.
+
+## Exporting
+
+The download button, **Export Sequences**, saves the view as PNG, which includes the IDs and the alignment side by side. It saves the sequences as FASTA or MEGA.
+
+## Selecting
+
+This view does not select nodes. To work with a node, select it in the [Network-View](Network-View) or the [Table](Table).

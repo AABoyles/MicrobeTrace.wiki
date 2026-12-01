@@ -1,52 +1,58 @@
-_Alignment_ refers to the process of matching each base (or gap) of a sequence (i.e. one collected from laboratory samples) to a base (or gap) of another known sequence (called a _reference_).
+Alignment lines up each of your sequences against a reference, so that the same position in every sequence sits in the same column. Turn it on in the Sequence Settings when your sequences are not already aligned, for example when they are raw reads of different lengths. If you aligned them elsewhere, leave Align set to None.
 
-## How Alignment Works
+## MicrobeTrace is not an aligner
 
-For example, let's discuss HIV. 95% of HIV cases in the US are of the HIV-1 subtype, for which there is a canonical reference sequence. This sequence is called **HXB2**.
+MicrobeTrace can align sequences, but that has never been its main job. For the best results, align your sequences with a dedicated tool first. There is a [list of sequence alignment software](https://en.wikipedia.org/wiki/List_of_sequence_alignment_software) on Wikipedia to start from.
 
-In the analysis of HIV, two common sites of interest are the polymerase region and the transcriptase region. However, these regions are separated by 
+Alignment is the one step where a bad setting can change every result that follows. A poor alignment makes unrelated bases look like mismatches, or makes shifted sequences look different from their neighbors. Those false differences change the distances, which change the links, clusters and trees. So look at the alignment before you trust anything built on it.
 
-## MicrobeTrace is not intended to be an aligner
+## Turning alignment on
 
-In spite of the fact that MicrobeTrace is capable of performing rudimentary alignments on sequences, this has never been its principle application. Accordingly, the best results from MicrobeTrace are likeliest to follow from using it with sequences which have been aligned by a capable bioinformaticist in [another program](https://en.wikipedia.org/wiki/List_of_sequence_alignment_software). However, recognizing the limitations of reality, we have attempted to make the aligner straightforward to use and test.
+Open the **Sequence Settings** button on the Files view. On the **Alignment** tab, the **Align** setting has two choices:
 
-The first thing to be aware of is the the included aligner uses HXB2 as its reference by default. If you are using MicrobeTrace to analyze sequences from other pathogens or organisms, **YOU MUST PROVIDE YOUR OWN REFERENCE SEQUENCE**. We cannot emphasize this strongly enough. Aligning non-HIV sequences to HXB2 will produce nonsense, and MicrobeTrace cannot tell the difference between HIV and non-HIV sequences to warn you.
+- **None** (the default): the sequences are used as they are.
+- **Smith-Waterman**: each sequence is aligned to the reference before distances are computed.
 
-Second, the MicrobeTrace aligner has been tuned to the pecularities of HIV. These may be acceptable for your use case, but you should try modifying the settings to see.
+The other alignment settings appear only when Smith-Waterman is chosen.
 
-## Interpreting sequence diagrams
+## Choosing a reference
 
-A sequence diagram is a simple visualization designed to show you, at a glance, if your alignment is satisfactory. In general, it is a table of colored cells in which each row represents a sequence, and each column represents a nucleotide location in the sequence. So, for example:
+The **Reference Source** setting says what the sequences are aligned to. It has three choices:
 
-![](https://image.ibb.co/nkL8oc/align_Good.png)
+- **Consensus** (the default). MicrobeTrace builds a reference from your sequences. It first picks a provisional reference, the sequence most similar to the others by k-mer comparison. If you have fewer than 12 sequences, that sequence is the reference. Otherwise it aligns all of them to it, and at each position keeps the most common base. Where gaps are the most common, the position is dropped.
+- **First Sequence**: the first sequence in your loaded files.
+- **Load From FASTA**: a **Reference** file input appears. Choose a FASTA file, then pick one of its sequences from the list next to it.
 
-(Note: this was taken directly from MicrobeTrace using the Aligner "Preview" button.)
+Earlier versions used HXB2 as a default reference for HIV. They no longer do (see [What's New](Whats-New)). If you analyze another organism, a reference from your own data or a reference you load is the right choice.
 
-Here we can see that columns of reasonably consistent colors represent nucleotides that are well-aligned relative to each other.
+## Alignment settings
 
-## Turning the knobs
+These are the scores and limits the aligner uses. The defaults are:
 
-One reason we're so cautious about alignments is that it is the only place in the MicrobeTrace workflow where a mis-calibrated option can lead to erroneous conclusions in every other vestige of the application. For example, here is a set of sequences which has been aligned using exceedingly poor configurations:
+| Setting | Default | What it does |
+| --- | --- | --- |
+| Match Reward | 1 | Score added for each matching base. |
+| Mismatch Cost | 1 | Score taken off for each mismatched base. |
+| Gap Opening Cost | 5 | Score taken off for starting a gap. |
+| Gap Extension Cost | 2 | Score taken off for each further position in a gap. |
+| Band Width | 100 | How many bases a gap may shift a sequence, beyond the difference in length from the reference. 0 is fastest. A blank band means no limit, which is slowest. |
 
-<a href="https://ibb.co/huf8oc">
-<img src="https://image.ibb.co/kiQKuH/align_VBad.png" alt="align_VBad" border="0"><br />
-Click for the full view
-</a>
+The aligner runs in global mode, so each whole sequence is lined up against the whole reference. A wider band places more gaps correctly but takes longer.
 
-While you can see that the sequences sort-of line up, the computer cannot. What it sees is that at any given point, the sequences don't match, and it penalizes them accordingly. This alignment is so harmful to the analytic product, it is likely that the analysis would be more accurate with no alignment at all.
+## What happens to sequence lengths
 
-<a href="https://ibb.co/kqNzuH">
-<img src="https://image.ibb.co/hWUeuH/alignBad.png" alt="alignBad" border="0"><br />
-Click for the full view
-</a>
+Once aligned, each sequence is set to the length of the reference. Leading gaps account for where it starts, and trailing gaps fill out a short sequence. Any part of a sequence that runs past the end of the reference is cut off. MicrobeTrace then tells you how many sequences were cut or padded.
 
-Here we have a much better alignment. This is a typical default configuration for this algorithm (though not MicrobeTrace's default). However, we can still see some bases being dropped in unsequenced regions and, more alarmingly, some sequences near the bottom showing slight shifts, which are very bad. However, the net effects may be within the bounds of analytic accuracy. Your mileage may vary.
+With Align set to None, sequences of different lengths are not lined up. MicrobeTrace warns you that positions will not correspond and that distances may be wrong.
 
-<a href="https://ibb.co/fgxA1x">
-<img src="https://image.ibb.co/nkL8oc/align_Good.png" alt="align_Good" border="0"><br />
-Click for the full view
-</a>
+## Check the result before you trust it
 
-Finally, this is a good alignment. We can discern clear columns, and it does not look like any row in the diagram is systematically shifted one direction or the other, relative to its neighbors. This is the alignment using MicrobeTrace's default settings.
+The **Sequence Settings** dialog has a preview at the bottom of the Alignment tab. Click it to refresh the preview. Each row is a sequence and each column is a position, drawn as colored cells.
 
-Please note that while the default settings created the best alignment, this is the from the use case for which MicrobeTrace's aligner was specifically designed. Again, your mileage may vary. I strongly encourage you to change the default settings and test them using the "Preview" feature.
+Look for:
+
+- columns of consistent color, which are positions that line up;
+- sequences that look shifted one way or the other relative to their neighbors;
+- long runs of gaps where you expected bases.
+
+If something looks wrong, change the Band Width or the scores and preview again. The Audit tab in the same dialog also checks for empty and all-gap sequences, and for RNA, before you load them.

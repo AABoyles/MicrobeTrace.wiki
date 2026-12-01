@@ -1,23 +1,27 @@
-If you started with a FASTA file, MicrobeTrace offers a heatmap visualization.
+The Heatmap view shows the distance between every pair of nodes as a grid of colored cells. Use it to see at a glance which pairs are close and which are far, and which nodes form groups. It is at **View > Charts > Heatmap**.
 
-To see it, click on "View" the Menu bar (at the top of the screen), and then "Heatmap". This will open a new window. Note that rendering the heatmap may take a moment, during which the window will appear blank. Once the computation is completed, the heatmap will appear.
+## Opening it
+
+The heatmap needs distances: sequences from a [FASTA-Files](FASTA-Files) file, or a [Distance-Matrices](Distance-Matrices) file. Computing it can take a moment, and the view shows its progress until it is ready. It builds the matrix for up to 3,000 nodes. With more, the view says the matrix is too large and suggests filtering the data.
 
 ## Interpreting
 
-Each cell in the heatmap represents the genetic distance between two sequences in the dataset. The cells across the diagonal (bottom-left to top-right) represent a comparison of a sequence to itself (i.e., will have a genetic distance of zero, resulting in the visibly distinct diagonal line). The scale bar on the right of the heatmap indicates the color scheme used for the range of genetic distances in the dataset analyzed. The actual genetic distance value can be viewed by hovering the mouse pointer over the desired cell in the matrix. A pop-up bubble will show the IDs of the two sequences and their calculated genetic distance.
+Each cell is the distance between two nodes. The diagonal, from bottom left to top right, compares each node with itself, so its distance is zero. The scale on the right shows the colors, from the smallest distance (**Low**) to the largest (**High**). Hover over a cell to see the two IDs and their distance.
 
-You can see the actual distance metric by hovering over the desired cell in the map. A popup will show the IDs of the two sequences and their distance.
+A grey cell means there is no distance for that pair, and a note above the grid says so. The metric named on the scale is the one chosen in the **Filter Links on** setting, described in [Distance-Metrics](Distance-Metrics).
 
-## Modifying
+## Settings
 
-The heatmap can be customized to suit your styling preferences. Click on "Edit" and "Settings" to open the settings modal. You can select the [distance metric](https://github.com/CDCgov/MicrobeTRACE/wiki/Distance-Metrics) used to populate the heatmap.
+Click the gear button, **Heatmap Settings**, to open the panel on the left.
 
-By default, the heatmap shows values emanating from bottom-left to top right, but this can be reconfigured to suit your use case by inverting either or both axes.
-
-The color scheme goes from dark blue in the low ranges to red in the high ranges, with an off-white in the middle. This was selected for aesthetic value and color-blind accessibility, but can be changed to suit other styling preferences. Simply click on the colors in the Color scheme row and select the desired replacement from the color picker widget.
-
-Finally, the heat map can show axis labels. This is disabled by default because it tends to create unreadable jumbles for more than a couple dozen sequences. If you have a reasonably small number of sequences, you might prefer to show the axis labels.
+- **Invert**: flip the **X-Axis**, the **Y-Axis**, or both. By default the first node is at the bottom and the first column is at the left.
+- **Color Scheme**: the **Low**, **Middle** and **High** colors. Click a swatch to pick another color.
+- **Axis Labels**: show or hide the node IDs along the axes. They are hidden by default, because labels for more than a couple of dozen nodes are hard to read.
 
 ## Exporting
 
-This graphic can be saved. To do this, click "File" in the Menu bar, and "Save Image". Use the Save dialog to navigate to the desired destination and type in a filename. The heatmap graphic can be saved as either a png or jpg image file. Click "Save" to save the file.
+The download button, **Export Heatmap**, saves the heatmap as PNG, JPEG, WebP or SVG, or its distances as CSV or Excel (XLSX). Under **Advanced**, set the **Scale** of the picture and its **Quality**. Images are saved from this view's own export button. The old **File > Save Image** item is gone.
+
+## Selecting
+
+The heatmap does not select nodes. To look at the nodes behind a cell, select them in the [Network-View](Network-View) or the [Table](Table).

@@ -1,43 +1,46 @@
-MicrobeTrace is a web application that renders existing data from high-risk contact networks. The network visualization can be customized according to supplemental data sources and mathematical inferences like the most probable transmission pathways. MicrobeTrace is a highly responsive, visual sequence analytics tool which can reduce the gap between data production and analytics and help you to discover, understand, and display relationships between patients (nodes). MicrobeTrace can be deployed on laptops to locations without any Internet access, thereby reducing both the startup cost and analysis time and effort.
+MicrobeTrace is a browser app for visualizing molecular epidemiology data: networks, trees, maps and charts built from sequences, link lists, distance matrices and node tables. Everything runs on your computer, and it works without an internet connection.
 
-For additional information, please see also the [User Manual](https://github.com/CDCgov/MicrobeTRACE/raw/master/MicrobeTrace_Manual.docx).
+**[Launch MicrobeTrace](https://aaboyles.github.io/MicrobeTrace/)** · [Download the demo data](https://github.com/aaboyles/MicrobeTrace/raw/master/demo/MicrobetraceDemoData.zip) · [What's new](Whats-New)
 
-## Before Use
+The app has its own Help (Help > Help), which works offline and covers the essentials. This wiki goes into more detail.
 
-* [System Requirements](https://github.com/AABoyles/WebMicrobeTrace/wiki/System-Requirements)
-* [Download Sample Data](https://github.com/CDCgov/MicrobeTRACE/releases/download/v0.1.9/examplefiles.zip)
+## Getting started
 
-## [Inputs](https://github.com/AABoyles/WebMicrobeTrace/wiki/Inputs)
+- [Quick Start](Quick-Start): a five-minute tour on the demo data
+- [Installation](Installation) and offline use
+- [System Requirements](System-Requirements)
+- [Privacy](Privacy): where your data goes (nowhere)
 
-[Loading Files](https://github.com/AABoyles/WebMicrobeTrace/wiki/Loading-Files)
+## Your data
 
-Types of Files:
-* [FASTA Files](https://github.com/AABoyles/WebMicrobeTrace/wiki/FASTA-Files)
-* [Edge Lists](https://github.com/AABoyles/WebMicrobeTrace/wiki/Edge-CSVs)
-* [Node Lists](https://github.com/AABoyles/WebMicrobeTrace/wiki/Node-CSVs)
-* [Distance Matrices](https://github.com/AABoyles/WebMicrobeTrace/wiki/Distance-Matrices)
+- [Loading Files](Loading-Files)
+- File formats: [FASTA](FASTA-Files) · [Link Lists](Link-Lists) · [Node Lists](Node-Lists) · [Distance Matrices](Distance-Matrices) · [Newick](Newick-Files)
+- [Saving and Sessions](Saving-and-Sessions): save, stash and export
+
+## Concepts
+
+- [Thresholds and Clusters](Thresholds-and-Clusters): how links and clusters are decided
+- [Distance Metrics](Distance-Metrics)
+- [Alignment](Alignment)
+- [Theory](Theory): why genetic distance suggests transmission
+- [Suspicious Network Topologies](Suspicious-Network-Topologies)
 
 ## Views
 
-* [Network](https://github.com/AABoyles/WebMicrobeTrace/wiki/Network-View)
-* [Table](https://github.com/AABoyles/WebMicrobeTrace/wiki/Table)
-* [Histogram](https://github.com/AABoyles/WebMicrobeTrace/wiki/Histogram)
-* [Map](https://github.com/AABoyles/WebMicrobeTrace/wiki/Map)
-* [Sequences](https://github.com/AABoyles/WebMicrobeTrace/wiki/Sequences)
-* [Heatmap](https://github.com/AABoyles/WebMicrobeTrace/wiki/Heatmap)
-* [Flow Diagram](https://github.com/AABoyles/WebMicrobeTrace/wiki/Flow-Diagram)
-* [3D Network](https://github.com/AABoyles/WebMicrobeTrace/wiki/3D-Network)
-* [Bubbles](https://github.com/AABoyles/WebMicrobeTrace/wiki/Bubbles)
-* [Waterfall](https://github.com/AABoyles/WebMicrobeTrace/wiki/Waterfall)
-* [Gantt](https://github.com/AABoyles/WebMicrobeTrace/wiki/Gantt)
-* [Timeline](https://github.com/AABoyles/WebMicrobeTrace/wiki/Timeline)
+| Group in the View menu | Views |
+| --- | --- |
+| (top of the menu) | [Network](Network-View) |
+| Charts | [Graph](Graph) · [Bubbles](Bubbles) · [Sankey Diagram](Sankey-Diagram) · [Heatmap](Heatmap) · [Gantt](Gantt) |
+| Tables | [Table](Table) · [Aggregation](Aggregation) · [Crosstab](Crosstab) · [Waterfall](Waterfall) · [Conflicts](Conflicts) |
+| Maps | [Map](Map) |
+| Phylogenetics | [Phylogenetic Tree](Phylogenetic-Tree) · [Sequences](Sequences) |
 
-## More
+The [Timeline](Timeline) bar plays your data through time in every view.
 
-* [Troubleshooting](https://github.com/AABoyles/WebMicrobeTrace/wiki/Troubleshooting)
+## Help and more
 
-## Advanced
-
-* ["Installation"](https://github.com/AABoyles/WebMicrobeTrace/wiki/Installation)
-* [Deployment](https://github.com/AABoyles/WebMicrobeTrace/wiki/Deployment)
-* [Contributing](https://github.com/AABoyles/WebMicrobeTrace/wiki/Contributing)
+- [Troubleshooting](Troubleshooting) · [Caching problems](Troubleshooting---Caching)
+- [Using MicrobeTrace with AI agents](AI-Agents)
+- [Cite MicrobeTrace](Cite-MicrobeTrace) · [Acknowledgements](Acknowledgements)
+- [Run your own server](Deployment) · [Report a bug or request a feature](https://github.com/aaboyles/MicrobeTrace/issues)
+- Videos: [webinar](https://www.youtube.com/watch?v=5E-_Kb7yvHU) · [MicrobeTrace for COVID-19](https://www.youtube.com/watch?v=he0Yq5yvToc) (both recorded with older versions, so some screens differ)

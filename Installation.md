@@ -1,18 +1,37 @@
-MicrobeTrace is a Web Application. Like most web applications, you don't typically "install" it, the way you might install a program. Unlike most web applications, it has been designed to work without internet access. It does this by downloading all of its files into your browser the first time you load it, and the loading the browser's copy of its files each time you go to the MicrobeTrace URL. This gives it the curious ability to behave as though it is connected to the internet, even when internet connection is available.
+This page explains how to open MicrobeTrace, how it works offline, how to install it as an app, and how updates reach you. There is nothing to download or install to use it.
 
-The benefits to this are two-fold: first, because MicrobeTrace performs all computations on the computer on which it is running (rather than on a cloud server), it is safe for use with PII. Second, because it caches all its resources on the user's computer, it can be deployed to environments without reliable internet access. However, it can, on certain systems, be "installed" to act more like a standard desktop program.
+## Open MicrobeTrace
 
-## In Chrome
+Go to <https://aaboyles.github.io/MicrobeTrace/> in a supported browser (see [System-Requirements](System-Requirements)). The app runs entirely in your browser. Your files are processed on your computer and are not uploaded.
 
-1. Navigate to [MicrobeTrace](http://microbetrace.herokuapp.com/)
-2. Click on the three dots at the top-right corner of the browser, hover over "More Tools" and click "Add to Desktop".
-3. In the popup dialog, click the "Add" button.
+## Use it offline
 
-MicrobeTrace should now appear on your desktop as though it were an installed program. Moreover, the browser bar should disappear when you access MicrobeTrace this way, giving it an even more program-like look-and-feel.
+The first time you open MicrobeTrace, your browser keeps a copy of the app. After that, it opens without a connection, even when you are offline. Views and libraries are copied the first time you use them, so a view you have opened once also works offline.
 
-## [In Firefox](https://support.mozilla.org/en-US/kb/create-desktop-shortcut-website)
+To check, load the page once while online, disconnect, and open the address again. If it does not load, see [Troubleshooting---Caching](Troubleshooting---Caching).
 
-1. Navigate to [MicrobeTrace](http://microbetrace.herokuapp.com/)
-2. Resize the Firefox window so you can see both your computer's desktop and the Firefox window on the same screen
-3. Click-and-hold the icon on the left of the address bar (where the URL is shown)
-4. While still holding the mouse button down, move the pointer to the desktop, then release the mouse button. 
+The demo data is also kept for offline use once it has been loaded. If you are offline and have never loaded it, the app says that it can't be loaded.
+
+## Install it as an app
+
+MicrobeTrace has a web app manifest, so a browser can install it as an app. Look for an install option in your browser's address bar or its menu. An installed copy opens in its own window, without the browser's address bar. Installing does not change how the app works or where your data goes.
+
+## Updates
+
+When a new version is ready, MicrobeTrace shows the message "A new version is available." Click it to reload. The reload discards unsaved work, so save your session first (see [Saving-and-Sessions](Saving-and-Sessions)).
+
+The new version is downloaded in the background and waits until you agree to reload. Your session is not swapped out while you are working.
+
+## Clearing everything
+
+To remove the offline copy and any stashed sessions, open **Help** > **About** and choose **Delete everything stored in this browser**. See [Privacy](Privacy).
+
+## Running your own copy
+
+To host MicrobeTrace on your own server, see [Deployment](Deployment).
+
+## Related pages
+
+- [Quick-Start](Quick-Start)
+- [System-Requirements](System-Requirements)
+- [Troubleshooting](Troubleshooting)

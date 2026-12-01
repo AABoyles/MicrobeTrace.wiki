@@ -1,7 +1,9 @@
-MicrobeTrace is designed to pick up where [HIVTRACE](https://github.com/veg/hivtrace) leaves off. Accordingly, it owes a tremendous debt of gratitude to the team at UCSD, especially Steven Weaver and Sergei Pond.
+MicrobeTrace began at the US Centers for Disease Control and Prevention (CDC). This copy is maintained independently by its contributors; CDC does not operate or endorse it. The people who built the original project are credited in [humans.txt](https://github.com/aaboyles/MicrobeTrace/blob/master/humans.txt).
 
-That said, it shares effectively no common code with HIVTRACE. Instead, the relevant functionality has been translated from C/C++ and Python into Javascript. And, like most modern Javascript projects, MicrobeTrace carries an enormous [list of dependencies](https://github.com/CDCgov/MicrobeTRACE/blob/master/package-lock.json). Thanks to all the developers who built and keep up these vital tools.
+MicrobeTrace is designed to pick up where [HIV-TRACE](https://github.com/veg/hivtrace) leaves off, and owes a tremendous debt of gratitude to the team at UCSD, especially Steven Weaver and Sergei Kosakovsky Pond. It shares no code with HIV-TRACE: the relevant methods were reimplemented to run in the browser.
 
-Any government-funded software development project is ultimately paid for by tax-payers. Our appreciation goes to everyone in (or subject to) the United States Federal Government who make this possible.
+Like most modern web applications, MicrobeTrace stands on a long [list of open-source libraries](https://github.com/aaboyles/MicrobeTrace/blob/master/THIRD_PARTY_NOTICES.md). Thanks to everyone who builds and maintains them.
 
-Finally, thanks to you for reading this, and hopefully using MicrobeTrace. I hope MicrobeTrace solves a problem for you. And, as always, if it doesn't (but you think it could and should) please [let us know!](https://github.com/CDCgov/MicrobeTRACE/issues)
+Thanks to everyone who has reported a bug, suggested a feature or used MicrobeTrace in their work. If it doesn't solve a problem you think it could, please [let us know](https://github.com/aaboyles/MicrobeTrace/issues).
+
+To cite MicrobeTrace, see [Cite MicrobeTrace](Cite-MicrobeTrace).

@@ -1,9 +1,17 @@
-If you experience issues while using MicrobeTrace, please [consult the documentation](https://github.com/CDCgov/MicrobeTRACE/wiki/Home) to see if there's a guide to explaining what you're seeing or correcting the error you're encountering.
+If MicrobeTrace isn't doing what you expect, these steps usually find the answer.
 
-If the documentation does not cover the problem you're having, please [check to see if anyone else has experienced similar issues in the past](https://github.com/CDCgov/MicrobeTRACE/issues?q=is%3Aissue).
+1. **Old or broken version?** See [Troubleshooting - Caching](Troubleshooting---Caching).
+2. **Data not loading as expected?** Check each file's kind and column choices in the Files view; see [Loading Files](Loading-Files). Where files disagree about a node, the [Conflicts](Conflicts) view lists the differences.
+3. **A view is empty?** Each view says what data it needs when it opens. Maps need location columns; Timeline and Gantt need a column of dates.
+4. **The network looks wrong?** See [Suspicious Network Topologies](Suspicious-Network-Topologies) and [Thresholds and Clusters](Thresholds-and-Clusters). Strange genetic distances often come from a poor [alignment](Alignment).
+5. **Still stuck?** Search the [existing issues](https://github.com/aaboyles/MicrobeTrace/issues?q=is%3Aissue), and if nobody has reported it, [open a new one](https://github.com/aaboyles/MicrobeTrace/issues/new).
 
-If you cannot find a description of your issue in the documentation or the issues, please [let us know](https://github.com/CDCgov/MicrobeTRACE/issues/new)!
+## Reporting a problem
 
-If your issue is an emergency requiring immediate attention, please [e-mail us](mailto:ells@cdc.gov). However, in the interest of assuring that any issues can be addressed systematically, please follow the above steps prior to sending your email. If possible, please also include sanitized data files, step-by-step instructions to replicate the issue, and a screenshot of the error message or otherwise confusing thing.
+A good report says what you did, what you expected, and what happened instead. Include your browser and its version, the MicrobeTrace version (Help > About), and a screenshot of any error.
 
-    **WARNING**: DO NOT E-MAIL PERSONALLY IDENTIFIABLE INFORMATION TO US. Doing so will result in your email being deleted and your address being blocked to prevent further leaks. In the event of such a leak, relevant information security offices will also be notified.
+If your problem depends on particular data, make a small file that shows it with made-up IDs and values.
+
+**Never post personally identifiable or patient data in an issue.** GitHub issues are public.
+
+To see developer messages in your browser's console, open MicrobeTrace with `?debug` at the end of the address.

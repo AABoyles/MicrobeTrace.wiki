@@ -1,34 +1,25 @@
-After loading data, you can view it in the table view. Each view owns its own data manipulation tools. A spreadsheet is provided below the network displaying data from the node CSV file. Searches over all CSV textual entries may be performed. Clicking on the column headers will sort all rows according to that column's data. Currently selected nodes in the network display will be sorted to the top of the spreadsheet. Selecting rows in the spreadsheet will highlight corresponding nodes in the network and geographic displays.
-1. Click the button next to the Settings button. The system displays the MicrobeTrace menu.
-2. Click the Table option. The system displays the table in a new window.
+The Table view lists your nodes, links or clusters as rows, with one column for each field. Use it to read exact values, sort them, and pick out rows to select in the other views. It is at **View > Tables > Table**.
 
-When viewing a table, you can search for a patient, sort the columns displayed, change the display options, navigate through the rows, etc.
+## Opening it
 
-### Changing Table Display Options
+Open the view once you have loaded data. Choose what to list with the buttons at the top: **Nodes**, **Links** or **Clusters**. **Links** lists only the links that are visible, so links hidden by the [link threshold](Thresholds-and-Clusters) do not appear.
 
-1. You can change the way data is displayed in a table.
-2. Click at the top left of the table. The system displays the Table Options pop up window.
-3. To change the size of the text displayed in a table, slide the Text Size slider to the left to make the text size smaller or to the right to make the size larger.
-4. To add or remove columns to display for nodes on the table, click the Node section. The system expands the Node section.
-5. To add or remove columns to display for links on the table, click the Link section. The system expands the Link section.
-6. After selecting the desired table options, click Close or click the X at the top right corner of the window to close it. The system closes the window and displays the table according to the selected options.
+## Choosing columns
 
-## Table Viewing Options
+The **Columns** box at the top lists every field of the rows you are viewing. Choose the fields you want, and they appear in the order you chose them. The first five are shown at first. To make the text larger or smaller, use the text size button, which has a slider.
 
-You can choose to view your table in Nodes view Or Links View.
+## Sorting
 
-## Sorting Table Data
+Click a column heading to sort the rows by that column.
 
-When in table view, the default sort for the entries is by ID. However you can change the sort by clicking on another column heading. The column used for a sort displays Table_12 when sorted in descending order. To reverse the sort, click the column heading again.
+## Selecting
 
-## Performing a Search
+Click a row to select its node. Click it again to clear the selection. Selected rows move to the top and are highlighted in the selected color.
 
-When in table view, you can perform a search using data in entries as search criteria. 
+Selection works both ways. Nodes you select in the [Network-View](Network-View), on the [Map](Map) or in another view show as selected here.
 
-You do not have to know the entire id to search for it. You can perform a partial search by entering any string in the entry. The system displays all entries that contain the entered criteria. 
+To find nodes, use the search box in the top bar, which says **Search nodes by ID** and searches the field chosen in the **Search field** menu beside it. The **Aa** button matches case, and the **ab** button matches whole words. Searching selects the nodes that match.
 
-1. Enter search criteria in the Search box. As you type, the system displays the entries that match your search criteria.
-2. To change the size of the text displayed in a table, slide the Text Size slider to the left to make the text size smaller or to the right to make the size larger.
-3. To add or remove columns to display for nodes on the table, click the Node section. The system expands the Node section.
-4. To add or remove columns to display for links on the table, click the Link section. The system expands the Link section.
-5. After selecting the desired table options, click Close or click the X at the top right corner of the window to close. The system closes the window.
+## Exporting
+
+The download button, **Export Table**, saves the rows as CSV, Excel (XLSX) or JSON. The export includes every field of each row, not only the columns you chose on screen. Give the file a name in **Filename**.

@@ -17,17 +17,17 @@ Your job is to figure out how the virus is evolving.
 
 ## Elementary Bioinformatics
 
-There are a lot of possible evolutionary pathways here. Any of these three could be the ancestor of the other two, which evolved independently. Any of the three could be the ancestor, and any of the remaining two could be and intermediary, and the final could be a descendant. They could be unrelated.
+There are a lot of possible evolutionary pathways here. Any of these three could be the ancestor of the other two, which evolved independently. Any of the three could be the ancestor, and any of the remaining two could be an intermediary, and the final could be a descendant. They could be unrelated.
 
 So, let's just start with a hypothesis: say, B and C both evolved from A. Is this the likeliest explanation?
 
-Well, it only takes one mutation to transform A into B, so let's say that happens with some probability. It takes two mutations to transform A into C, so that happens with some smaller probability. However, we can observe that one of the mutations required to turn A into C is the mutation required to turn A into B. Accordingly, it is a simpler (and thus likelier to be true) explanation to propose that A is the ancestor, B is it's descendant, and C is B's descendant.
+Well, it only takes one mutation to transform A into B, so let's say that happens with some probability. It takes two mutations to transform A into C, so that happens with some smaller probability. However, we can observe that one of the mutations required to turn A into C is the mutation required to turn A into B. Accordingly, it is a simpler (and thus likelier to be true) explanation to propose that A is the ancestor, B is its descendant, and C is B's descendant.
 
 ## Scaling up
 
-This type of reasoning is fundamentally based on computing the genetic distances between sequences. The type of genetic distance in this case is called [Single Nucleotide Polymorphisms](https://github.com/CDCgov/MicrobeTRACE/wiki/SNPs), but that's just the fancy name for "count of letters that changed." A and B have a distance of 1, B and C have a distance of 1, and A and C have a distance of 2. When you give MicrobeTrace a [FASTA file](FASTA-File), it does this to every pair of sequences in that file. (Note that MicrobeTrace computes SNPs, but by default uses a different genetic distance algorithm called [TN93](https://en.wikipedia.org/wiki/Models_of_DNA_evolution#TN93_model_(Tamura_and_Nei_1993)), but the general principle is similar).
+This type of reasoning is fundamentally based on computing the genetic distances between sequences. The type of genetic distance in this case is called [Single Nucleotide Polymorphisms](Distance-Metrics), but that's just the fancy name for "count of letters that changed." A and B have a distance of 1, B and C have a distance of 1, and A and C have a distance of 2. When you give MicrobeTrace a [FASTA file](FASTA-Files), it does this to every pair of sequences in that file. (MicrobeTrace can compute SNPs, but by default it uses a corrected distance called [TN93](Distance-Metrics). The principle is the same.)
 
-We can represent this data as an [edge list](Edge-CSV), like so:
+We can represent this data as a [link list](Link-Lists), like so:
 
 | source | target | distance |
 | ------ | ------ | -------- |
@@ -35,9 +35,9 @@ We can represent this data as an [edge list](Edge-CSV), like so:
 | A      | C      | 2        |
 | B      | C      | 1        |
 
-Not that "source" and "target" are not meaningful in this context, and simply indicate that the column they head contains the identifier for one of the viruses.
+Note that "source" and "target" are not meaningful in this context, and simply indicate that the column they head contains the identifier for one of the viruses.
 
-Alternately, we can represent this data in the form of a [Distance Matrix](Distance-Matrix). The distance matrix for this network looks like this:
+Alternately, we can represent this data in the form of a [Distance Matrix](Distance-Matrices). The distance matrix for this network looks like this:
 
 |   | A | B | C |
 | - | - | - | - |

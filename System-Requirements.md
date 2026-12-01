@@ -1,3 +1,7 @@
-MicrobeTrace is capable of running on any computer running Google Chrome, Firefox, or Microsoft Edge. Please note that **MicrobeTrace is not compatible with any version of Microsoft [Internet Explorer](https://github.com/AABoyles/WebMicrobeTrace/wiki/Internet-Explorer)** (and probably never will be). Other browsers may work, but have not been comprehensively tested.
+MicrobeTrace runs in a current version of Chrome, Edge or Firefox, on any operating system. Other modern browsers may work but are not regularly tested. There is nothing to install; see [Installation](Installation).
 
-Please [let us know](http://github.com/cdcgov/MicrobeTrace/issues) if you encounter any issues running MicrobeTrace.
+It relies on modern browser features (JavaScript modules, Web Workers and WebAssembly), so older browsers, including any version of Internet Explorer, won't work.
+
+All the work happens on your computer, so large datasets need memory and time. Comparing every pair of sequences grows with the square of the number of sequences.
+
+If MicrobeTrace doesn't work in your browser, please [let us know](https://github.com/aaboyles/MicrobeTrace/issues).
