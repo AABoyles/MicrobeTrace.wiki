@@ -12,7 +12,7 @@ The demo is a saved session of 88 nodes, with sequences and links already comput
 
 ## 3. Look at the network
 
-The Network view opens with the nodes and links. Each line is a link within the Link Threshold, and each cluster is a group of nodes connected by links. The statistics panel shows how many links, clusters and singletons there are. See [Network-View](Network-View) for moving around the view.
+The Network view opens with the nodes and links. Each line is a link within the Link Threshold, and each cluster is a group of nodes connected by links. The network summary, along the bottom of the page, shows how many links, clusters and singletons there are. See [Network-View](Network-View) for moving around the view.
 
 ## 4. Change the Link Threshold
 

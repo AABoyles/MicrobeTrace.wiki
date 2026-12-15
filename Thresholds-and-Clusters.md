@@ -24,7 +24,7 @@ Some pairs never link:
 
 Clusters are the connected groups of nodes: nodes are in the same cluster when you can reach one from the other along visible links. Because clusters come from the links, they change with the threshold. Raising it can join clusters, and lowering it can split them.
 
-A singleton is a node with no visible links. The statistics panel counts links, clusters and singletons. It counts a cluster only when it has more than one node.
+A singleton is a node with no visible links. The network summary, along the bottom of the page, counts links, clusters and singletons. It counts a cluster only when it has more than one node.
 
 **Minimum Cluster Size** (default 1) hides clusters with fewer nodes than the number you enter. **Show All Hidden**, in the same tab, shows everything again.
 

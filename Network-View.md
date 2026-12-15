@@ -8,7 +8,7 @@ Load data with at least some nodes and links. Links come from a [Link-Lists](Lin
 
 Each dot is a node and each line is a link. Nodes that are linked, directly or through other nodes, form a cluster. A node with no links is a singleton.
 
-The statistics box shows nodes (and how many are selected), links, clusters and singletons. Right-click it for **Drag** or **Hide**. Turn it off under **Settings**, Filtering tab, **Statistics**.
+The network summary, one line along the bottom of the page under every view, shows nodes (and how many are selected), links, clusters and singletons. Turn it on and off with **View** > **Network Summary**, or under **Settings**, Filtering tab, **Network Summary**.
 
 Hover over a node to see its tooltip. With **Neighbors** set to **Highlighted** on the **Network** tab, hovering also highlights the node's neighbors, which is slower on large networks.
 
@@ -43,4 +43,4 @@ Colors are set in **Settings**, on the **Styling** tab, which each **Colors…**
 
 ## Exporting
 
-The download button, **Export Network**, saves the view as PNG, JPEG, WebP or SVG. Under **Advanced**, set the **Scale**. The export includes the color legends and the statistics box when they are showing.
+The download button, **Export Network**, saves the view as PNG, JPEG, WebP or SVG. Under **Advanced**, set the **Scale**. The export includes the color legends, and the network summary as a line of text at the bottom, when they are showing.
