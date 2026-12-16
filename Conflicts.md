@@ -4,7 +4,7 @@ To open it, choose **View**, then **Conflicts** (under Tables). Only one Conflic
 
 ## Opening it
 
-The view needs at least two files that disagree about a node. If no two files do, it says "No two files disagree about a node."
+The view needs at least two files that disagree about a node. If no two files do, it says "No two files disagree about a node." The **Conflicts** entry in the View menu is dimmed in that case, and its hover text says "No disagreements about any nodes exist in the data."
 
 ## Which value is used
 

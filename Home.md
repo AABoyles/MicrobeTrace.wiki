@@ -31,7 +31,7 @@ The app has its own Help (Help > Help), which works offline and covers the essen
 | --- | --- |
 | (top of the menu) | [Network](Network-View) |
 | Charts | [Graph](Graph) · [Bubbles](Bubbles) · [Sankey Diagram](Sankey-Diagram) · [Heatmap](Heatmap) · [Gantt](Gantt) |
-| Tables | [Table](Table) · [Aggregation](Aggregation) · [Crosstab](Crosstab) · [Waterfall](Waterfall) · [Conflicts](Conflicts) |
+| Tables | [Table](Table) · [Aggregation](Aggregation) · [Waterfall](Waterfall) · [Conflicts](Conflicts) |
 | Maps | [Map](Map) |
 | Phylogenetics | [Phylogenetic Tree](Phylogenetic-Tree) · [Sequences](Sequences) |
 

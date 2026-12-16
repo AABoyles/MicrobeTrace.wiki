@@ -24,7 +24,7 @@ While the timeline is on, the network's **Pin** button is disabled.
 
 ## Which views it changes
 
-Any view that counts or draws the visible nodes and links follows the timeline. Examples are the network, the Graph, Aggregation, Crosstab, Sankey Diagram and Gantt.
+Any view that counts or draws the visible nodes and links follows the timeline. Examples are the network, the Graph, Aggregation, Sankey Diagram and Gantt.
 
 ## Selecting and exporting
 
